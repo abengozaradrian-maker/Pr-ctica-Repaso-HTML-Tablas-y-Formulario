@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva</title>
+</head>
+<body>
+    <h1>Haga su reserva</h1>
+    <form action="procesareserva.php" get>
+            <fieldset><legend>Datos Personales</legend>
+         <p>
+            <label for="nom">Nombre:</label>
+             <input type="text" maxlength="100" id="nom" name="nom" placeholder="Escriba su nombre completo">
+          </p>
+          <p>
+            <label for="ape">Apellidos:</label>
+             <input type="text" maxlength="100" id="ape" name="ape" placeholder="Escriba su apellido completo">
+          </p>
+          <p>
+            <label for="DNI">DNI:</label>
+             <input type="text" maxlength="10" id="DNI" name="DNI" required placeholder="DNI con letra">
+          </p>
+          </fieldset>
+          <fieldset><legend>Datos de Estancia</legend>
+          <p>
+            Individual:
+            <input type="radio" value="Individual" checked name="Habitación" id="Individual">
+            Doble:
+            <input type="radio" value="Doble" name="Habitación" id="Doble">
+            Triple:
+            <input type="radio" value="Triple" name="Habitación" id="Triple">
+          </p>
+          <p>
+            <label for="prov">Número de personas:</label>
+            <select name="prov" id="prov">
+                <option value="1" selected>1</option>
+                <option value="2">2</option>
+                <option value="2">3</option>
+            </select>
+          </p>
+          <p>
+            <label for="mascotas">Llevo mascotas:</label><input id="mascotas" type="checkbox" name="mascotas">
+          </p>
+          <p>
+            <input type="date" name="fecha_llegada">
+          </p>
+          <p>
+            <input type="time" name="hora_llegada">
+          </p>
+          </fieldset>
+          <!--Botones de envío y reset-->
+          <input type="submit" value="Enviar datos">
+          <input type="reset">
+        </form>
+        <a href="index.html">Haga su reserva</a>
+</body>
+</html>
